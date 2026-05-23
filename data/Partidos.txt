@@ -1,0 +1,6 @@
+null;null;null;null;0;0
+German;Germania;Andres;Pedro;17;16
+pablo;Antonio;Gimenes;Jimena;19;2
+Pedro;Pablo;Samanta;Emilio;18;2
+Pablo;Ramiro;Emilia;Maria;10;11
+Pedro;Pablo;emilio;Emilia;20;10
